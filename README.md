@@ -6,6 +6,10 @@
 
 One complete donut recipe for 1 kg of high-protein flour: exact amounts of flour, yeast, sugar, eggs, milk, butter and salt, kneading and proofing steps with times and temperatures, frying at 170-175 C, two toppings (cinnamon sugar and chocolate glaze) and three fail-proof tips, so the donuts come out crisp outside, tender inside, and never greasy. Strong flour gets a full knead and a patient proof, which is what keeps the crumb light. `main.py` writes the recipe deterministically to `/output/entry.txt` (1000 characters, inside the gate).
 
+## Notes for the baker
+
+Strong flour is the whole point of the recipe: it needs the longer knead and the full hour of proofing to build its gluten, and that is what keeps the crumb light instead of dense. The oil temperature is the other half of it — a thermometer is worth more than a timer here.
+
 ## Running it
 
 ```sh
